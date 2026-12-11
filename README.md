@@ -46,3 +46,12 @@ jvlang-relay -json summary
 
 - **Zero API Key Upload**: This Go module only fetches the public aggregated JSON snapshot `https://jvlangai.com/assets/v2/data/alive.json`.
 - **Objective Ordering**: All relay rankings follow strictly objective public metrics (consecutive online streak & public quote count).
+
+<!-- WAVE48_SNAPSHOT_START -->
+## 2026-12-12 Live Telemetry Snapshot (356 / 776 Relays Online · 45.9%)
+
+- **Flagship Model Coverage**: GPT-6.3 Astra ($8/$40, 1.05M ctx), GPT-6.2 Sol (93 relays), Claude Opus 5.5 (261 relays), Claude Fable 5.2 (136 relays), Gemini 4 Neon (118) / Carbon (129) / Hydrogen (127) / Argon (176, **retiring 2026-12-15 -> auto-routes to 2x Carbon**), DeepSeek V4 Pro (166), Kimi K3.1 Pro (102), GLM 5.4 (60), MiniMax M4 (52), Qwen4 Max (37).
+- **Remote Streamable HTTP MCP**: `https://jvlangai.com/mcp` (metadata: `https://jvlangai.com/.well-known/mcp/server.json`, stateless, read-only, zero API-key upload).
+- **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json) · [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.csv)
+- **Live Verification**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_w48&utm_campaign=g1030-20) · [Zero-Upload Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_cli_w48&utm_campaign=g1030-20)
+<!-- WAVE48_SNAPSHOT_END -->
