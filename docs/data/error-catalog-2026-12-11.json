@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "benchmark": {
+    "monitored": 775,
+    "onlineStable": 360,
+    "onlineRatePct": 46.5,
+    "recentOffline": 2,
+    "warning3dPlus": 413
+  },
+  "clients": [
+    "Dify",
+    "n8n",
+    "Trae",
+    "Windsurf",
+    "Goose",
+    "Claude Code",
+    "OpenCode",
+    "Zed"
+  ],
+  "errors": [
+    {
+      "code": "404_double_v1",
+      "label": "404 Not Found (Base URL //v1 双斜杠或漏 /v1)",
+      "rootCause": "Dify/n8n/Trae 自动拼接 /v1/chat/completions 或 /v1/messages，若 Base URL 末尾多写 /v1 或 / 触发 //v1 404",
+      "fix": "OpenAI 兼容填 https://your-relay.com/v1（不带尾斜杠）；Anthropic 原生协议填 https://your-relay.com（不带 /v1）"
+    },
+    {
+      "code": "400_model_not_found",
+      "label": "400/404 model_not_found 或无可用渠道",
+      "rootCause": "中转站未开通对应模型分组、模型 ID 大小写/日期后缀不匹配，或该站上游渠道已下线",
+      "fix": "先调用 GET /v1/models 核对精确模型 ID，并在 jvlangai.com/alive 核验该站是否已进入 413 家失联预警名单"
+    },
+    {
+      "code": "401_invalid_key",
+      "label": "401 invalid_api_key / invalid x-api-key",
+      "rootCause": "Anthropic 协议要求 x-api-key + anthropic-version 请求头，OpenAI 协议要求 Authorization: Bearer；混用协议或令牌余额归零即报 401",
+      "fix": "使用本页 OpenAI⇄Anthropic curl 转换器核对请求头，并在控制台检查令牌限额与到期时间"
+    },
+    {
+      "code": "429_rate_limit",
+      "label": "429 rate_limit_error / RPM 并发超限",
+      "rootCause": "中转站共享上游号池在高峰期并发打满，或阿里云/智谱 5h 滚动窗口触顶",
+      "fix": "在 Dify/n8n 启用 2~3 次指数退避重试，或切至近 30 天高稳定中转站 / 阿里云百炼企业通道"
+    },
+    {
+      "code": "529_overloaded",
+      "label": "529 overloaded_error / 502 Bad Gateway",
+      "rootCause": "上游 Anthropic 过载或中转站反代节点宕机/跑路前兆",
+      "fix": "立即在 jvlangai.com/alive 查该站今日是否绿灯；若连续 502/529，切备用稳定站或腾讯云海外轻量自建 LiteLLM 容灾"
+    },
+    {
+      "code": "stream_timeout",
+      "label": "Stream Timeout / SSE 中断（长上下文思考截断）",
+      "rootCause": "Nginx/Cloudflare 默认 60s~100s 首包超时，Claude Opus/Sonnet 深度思考超过 60s 被反代强断",
+      "fix": "将客户端 Timeout 调至 >=180s，或自建 LiteLLM/New-API 网关设置 proxy_read_timeout 300s"
+    }
+  ]
+}
