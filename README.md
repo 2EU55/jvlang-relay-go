@@ -3,7 +3,7 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/2EU55/jvlang-relay-go.svg)](https://pkg.go.dev/github.com/2EU55/jvlang-relay-go)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **2026-12-11 Live Benchmark**: Across **775** monitored third-party LLM API relays, only **360 (46.5%)** are online today, **2** went offline this week, and **413 (53.3%)** have been unreachable for 3+ consecutive days. Always verify live green status before recharging at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=pkg_go_dev&utm_campaign=g1030-20).
+> **2026-12-11 Live Benchmark**: Across **775** monitored third-party LLM API relays, only **360 (45.9%)** are online today, **2** went offline this week, and **413 (53.3%)** have been unreachable for 3+ consecutive days. Always verify live green status before recharging at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=pkg_go_dev&utm_campaign=g1030-20).
 
 ## Quick Install (Go / Homebrew / Zero-Install Remote MCP)
 
@@ -55,3 +55,6 @@ jvlang-relay -json summary
 - **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json) · [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.csv)
 - **Live Verification**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_w48&utm_campaign=g1030-20) · [Zero-Upload Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_cli_w48&utm_campaign=g1030-20)
 <!-- WAVE48_SNAPSHOT_END -->
+
+<!-- JVLANG-SYNC-2026-12-12-W50 -->
+> **2026-12-12 Cleaned Dataset Sync**: 356/776 relays online (45.9%) · 95,881 outlier-cleaned quotes (3,487 outliers purged) · GPT-6.3 Astra official $8/ vs cleaned floor $4/ · Live uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)
