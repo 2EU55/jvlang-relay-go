@@ -62,3 +62,6 @@ jvlang-relay -json summary
 
 <!-- JVLANG-SYNC-2026-12-12-W50 -->
 > **2026-12-12 Cleaned Dataset Sync**: 356/776 relays online (45.9%) · 95,881 outlier-cleaned quotes (3,487 outliers purged) · GPT-6.3 Astra official $8/ vs cleaned floor $4/ · Live uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)
+
+<!-- jvlang-wave55-context-cache -->
+> **2026-12-12 Live Tool**: Test whether a 0.5x discount relay costs **2.08x more** by turn 25 due to stripped Prompt Cache reads — zero-upload local [Context Cache Simulator](https://jvlangai.com/tools/context-cache-simulator?utm_source=github&utm_medium=oss_readme&utm_campaign=g1030-19) · [354-Relay Live Green Board](https://jvlangai.com/alive?utm_source=github&utm_medium=oss_readme&utm_campaign=g1030-19) · [GPT-6.3 Astra / Gemini 4 Benchmark](https://2eu55.github.io/ai-api-relay-monitor/eu-coding-agent-context-cache-tax-gpt63-claude55-gemini4-vat-2026-12-12.html)
